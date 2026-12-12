@@ -1,0 +1,79 @@
+[
+  {
+    "id": "v04-01",
+    "source_id": "v04",
+    "start_s": 890.29,
+    "end_s": 979.78,
+    "category": "gameplay",
+    "title_th": "สะพานหักกลางทาง",
+    "reason": "They are choosing a route when the bridge collapses mid-crossing and they scramble and run, with a teammate yelling behind them; a visual, self-contained disaster beat.",
+    "score": 0.88,
+    "game": "survival-coop"
+  },
+  {
+    "id": "v04-02",
+    "source_id": "v04",
+    "start_s": 1437.33,
+    "end_s": 1543.38,
+    "category": "fun",
+    "title_th": "กลัวแมงมุม กว่าไม่รักกัน",
+    "reason": "He admits his spider phobia is the worst he has, then the 'do we not love each other?' joke lands before the mace/food exchange; the banter stands alone.",
+    "score": 0.86,
+    "game": "survival-coop"
+  },
+  {
+    "id": "v04-03",
+    "source_id": "v04",
+    "start_s": 3358.2,
+    "end_s": 3480.8,
+    "category": "gameplay",
+    "title_th": "พายุทะเลทรายกับกล่องเปิด",
+    "reason": "They head for a chest, fly over it, and the desert storm rolls in while they count what is left; a clear setup with a storm payoff.",
+    "score": 0.85,
+    "game": "survival-coop"
+  },
+  {
+    "id": "v04-04",
+    "source_id": "v04",
+    "start_s": 4360.94,
+    "end_s": 4470.0,
+    "category": "gameplay",
+    "title_th": "อาร์มิกอลตาย อาหารเหลือ 25%",
+    "reason": "After Armigoll dies and Rafi drops below, they argue over who will starve first while food sits at 25% (Hoshi 10%); tension with a quick joke.",
+    "score": 0.82,
+    "game": "survival-coop"
+  },
+  {
+    "id": "v04-05",
+    "source_id": "v04",
+    "start_s": 6817.18,
+    "end_s": 6939.65,
+    "category": "gameplay",
+    "title_th": "เอาออกยังไง ในห้องบอส",
+    "reason": "Something is stuck/painful in the boss room, they cannot remove it and must stay still, then race up the climb before the sniper line; a tense boss-prep sequence.",
+    "score": 0.87,
+    "game": "survival-coop"
+  },
+  {
+    "id": "v04-06",
+    "source_id": "v04",
+    "start_s": 8487.18,
+    "end_s": 8655.35,
+    "category": "gameplay",
+    "title_th": "พายุพัดพาโฮชิไปอีกซีก",
+    "reason": "On the summit they argue about passing the boss, then a storm blows Hoshi to the other side of the map; near-death and separation make a strong short.",
+    "score": 0.9,
+    "game": "survival-coop"
+  },
+  {
+    "id": "v04-07",
+    "source_id": "v04",
+    "start_s": 9190.42,
+    "end_s": 9305.12,
+    "category": "fun",
+    "title_th": "3,599 หัก 20% ขอยูโร 599",
+    "reason": "Donation-goal haggling: a 3,599 target with a 20% cut, then asking for 599 and 'I want money not love', ending on the '28 years? next year' joke; audience-interaction comedy.",
+    "score": 0.82,
+    "game": "survival-coop"
+  }
+]

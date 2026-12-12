@@ -5,7 +5,7 @@ import config, gpu_env
 from features import wav_path, SR
 from windows import merge_windows
 
-PAD_S = 60
+PAD_S = config.TRANSCRIBE_PAD_S
 BOOST_AF = "highpass=f=80,loudnorm=I=-16:TP=-1.5:LRA=11"
 
 def boost(x: np.ndarray, sr: int = SR) -> np.ndarray:

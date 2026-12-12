@@ -1,0 +1,14 @@
+{
+  "INPUT_DIR": "G:\\My Drive\\FilmCraft\\Hoshi_1489\\2026-11",
+  "CHANNEL": "hoshi_1489",
+  "JOB": "2026-11",
+  "CLIP_MIN_S": 30,
+  "CLIP_MAX_S": 180,
+  "CATEGORIES": ["gameplay", "fun", "meme"],
+  "CLIPS_PER_VIDEO": "4-8",
+  "ASPECT": "16:9",
+  "LANGUAGE": "th",
+  "APPROVAL": "auto",
+  "TRANSCRIBE_PAD_S": 90,
+  "TIMELINE_NAME_FORMAT": "{ชื่อคลิป}-{ชื่อเกม}-vdo"
+}

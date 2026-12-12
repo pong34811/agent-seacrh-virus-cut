@@ -1,0 +1,79 @@
+[
+ {
+  "id": "v02-01",
+  "source_id": "v02",
+  "start_s": 875.0,
+  "end_s": 998.61,
+  "category": "fun",
+  "title_th": "ใครตายคนแรกก็เกย์",
+  "reason": "Chaotic early round where a death lands, the streamer jokes that the first to die was gay and that everyone's mic was left off, then the team sprints to follow one player. The deadpan 'who's left?' closer lands as a standalone bit.",
+  "score": 0.78,
+  "game": "Backrooms"
+ },
+ {
+  "id": "v02-02",
+  "source_id": "v02",
+  "start_s": 5377.58,
+  "end_s": 5438.78,
+  "category": "gameplay",
+  "title_th": "ไฟฉายวางอยู่บนโต๊ะ",
+  "reason": "Pitch-dark floor with only a red glow; the streamer digs a flashlight off the table and tests whether the thing follows the line of sight, then has to decide whether to walk or stay still. Tense, self-contained survival beat.",
+  "score": 0.88,
+  "game": "Backrooms"
+ },
+ {
+  "id": "v02-03",
+  "source_id": "v02",
+  "start_s": 7499.16,
+  "end_s": 7596.95,
+  "category": "gameplay",
+  "title_th": "จ้องมันนานเกินไปก็ถูกกิน",
+  "reason": "The creature charges in after grabbing him; he learns that staring too long makes it warp away, so he has to hold the stare and shuffle forward slowly. Clear 'rule of the monster' gameplay with panic and a close call.",
+  "score": 0.9,
+  "game": "Backrooms"
+ },
+ {
+  "id": "v02-04",
+  "source_id": "v02",
+  "start_s": 10145.29,
+  "end_s": 10263.33,
+  "category": "fun",
+  "title_th": "ทำไมโฮชิรอดคนเดียว",
+  "reason": "He dies while Hoshi alone survives, the red glow signals Chalar arriving, and he can't stand it so he demands to play a single-player ghost game instead. The 'why did Hoshi survive?' question and the 'no no, don't' protest are funny out of context.",
+  "score": 0.84,
+  "game": "Backrooms"
+ },
+ {
+  "id": "v02-05",
+  "source_id": "v02",
+  "start_s": 11921.28,
+  "end_s": 12041.0,
+  "category": "gameplay",
+  "title_th": "3 2 1 แล้วลงไปกัน",
+  "reason": "The group argues over whether to drop together through the unlocked hole, counts 3-2-1, and everyone gets clipped or eaten in the fall. The trust countdown and the resulting pile of deaths make a tight, punchy round.",
+  "score": 0.87,
+  "game": "Backrooms"
+ },
+ {
+  "id": "v02-06",
+  "source_id": "v02",
+  "start_s": 12745.16,
+  "end_s": 12889.71,
+  "category": "meme",
+  "title_th": "เป็นเมียใช่มั้ย",
+  "reason": "Instant 'are you a wife?' banter, then the 'I'll die, answer is yes' collapse and the mutual stabbing 'turn around and stab him' moment, capped by him declaring he's taken revenge on everyone. Absurd and quotable without any prior context.",
+  "score": 0.92,
+  "game": "Backrooms"
+ },
+ {
+  "id": "v02-07",
+  "source_id": "v02",
+  "start_s": 14511.74,
+  "end_s": 14657.29,
+  "category": "fun",
+  "title_th": "เปลี่ยนชื่อเป็นม่วง",
+  "reason": "He fusses over the avatar's oversized eyes and purple hair while chat pushes him to rename it, ending with the streamer settling on 'purple'. Audience-driven customization talk that works as a light standalone bit.",
+  "score": 0.8,
+  "game": "Backrooms"
+ }
+]

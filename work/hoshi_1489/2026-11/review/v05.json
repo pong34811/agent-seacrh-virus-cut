@@ -1,0 +1,79 @@
+[
+ {
+  "id": "v05-01",
+  "source_id": "v05",
+  "start_s": 851.2,
+  "end_s": 987.95,
+  "category": "gameplay",
+  "title_th": "เหลือวิญญาสองคน",
+  "reason": "Two players are down and can only hear each other; they realise they are both specters and work out the dodge-chip, a compact death-to-spectator mechanic beat.",
+  "score": 0.82,
+  "game": "R.E.P.O."
+ },
+ {
+  "id": "v05-02",
+  "source_id": "v05",
+  "start_s": 1592.0,
+  "end_s": 1679.11,
+  "category": "gameplay",
+  "title_th": "ถ่ายเลือดให้โนว่า",
+  "reason": "The crew tries to save Nova with a blood transfusion, then argues over direction and where Fei and Arm are before he dies - a rescue-and-chaos mini-arc.",
+  "score": 0.78,
+  "game": "R.E.P.O."
+ },
+ {
+  "id": "v05-03",
+  "source_id": "v05",
+  "start_s": 2534.16,
+  "end_s": 2689.17,
+  "category": "gameplay",
+  "title_th": "เห็นเป็ดไหม",
+  "reason": "He is being chased while short on blood, tries to shake it off, then realises he was followed the whole time; the 'did you see the duck?' punchline lands on the payoff.",
+  "score": 0.86,
+  "game": "R.E.P.O."
+ },
+ {
+  "id": "v05-04",
+  "source_id": "v05",
+  "start_s": 3680.39,
+  "end_s": 3804.49,
+  "category": "gameplay",
+  "title_th": "ตายแล้วขึ้นรถ",
+  "reason": "Nua dies but gets back in the car and survives, leading to 'everyone is Nova' as the round ends - a quick death-and-recovery arc.",
+  "score": 0.74,
+  "game": "R.E.P.O."
+ },
+ {
+  "id": "v05-05",
+  "source_id": "v05",
+  "start_s": 6934.0,
+  "end_s": 7089.22,
+  "category": "gameplay",
+  "title_th": "แย่งทุกตาเลย",
+  "reason": "The whole lobby fights over the full-blood/stamina bar, with 'be single forever for the rest of your life' and a 50/40 vote; loud, quotable co-op chaos.",
+  "score": 0.88,
+  "game": "R.E.P.O."
+ },
+ {
+  "id": "v05-06",
+  "source_id": "v05",
+  "start_s": 7807.0,
+  "end_s": 7983.0,
+  "category": "gameplay",
+  "title_th": "ฆ่ากันจนเหลือสองคน",
+  "reason": "A deathmatch where everyone kills everyone down to two, argues who deserves the win (king vs. loser), then one player is too tired to continue and wants to restart.",
+  "score": 0.93,
+  "game": "R.E.P.O."
+ },
+ {
+  "id": "v05-07",
+  "source_id": "v05",
+  "start_s": 10029.32,
+  "end_s": 10166.19,
+  "category": "gameplay",
+  "title_th": "เราเป็นโจรปล้น",
+  "reason": "They admit they've been looting/thieving, tally the two bars left, and panic about giving all the money away before remembering tomorrow's live; a funny greed beat.",
+  "score": 0.8,
+  "game": "R.E.P.O."
+ }
+]

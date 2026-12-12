@@ -1,0 +1,57 @@
+[
+ {
+  "id": "v03-01",
+  "source_id": "v03",
+  "start_s": 5015.08,
+  "end_s": 5145.0,
+  "category": "fun",
+  "title_th": "ติดก่อ 3 วัน นึกว่าทำอาหาร",
+  "reason": "He answers a food-photo question (selfies with every meal, steak A5, easy vs hard to eat), then a '3 days co-parenting' plan gets misread as cooking, so the 'I thought we'd cook' punchline lands as a standalone joke.",
+  "score": 0.86,
+  "game": "LIVE"
+ },
+ {
+  "id": "v03-02",
+  "source_id": "v03",
+  "start_s": 6140.31,
+  "end_s": 6203.28,
+  "category": "meme",
+  "title_th": "เอาช้างใส่ตู้เย็นยังไง",
+  "reason": "Classic fridge-elephant riddle answered with the absurd 'make the fridge bigger, open it, put the elephant in, close it' routine, then a sudden nosebleed/confusion tangent. Self-contained absurd joke.",
+  "score": 0.83,
+  "game": "LIVE"
+ },
+ {
+  "id": "v03-03",
+  "source_id": "v03",
+  "start_s": 8119.76,
+  "end_s": 8184.0,
+  "category": "meme",
+  "title_th": "โมเดลสูง 173 ยืนเหนือทุกคน",
+  "reason": "A height comparison escalates: the model is 173 cm, taller than the 169/170 cm partners, then someone claims 180 and he immediately 'lowers it to 175', capping on the last height of 152. Quick, quotable number joke.",
+  "score": 0.89,
+  "game": "LIVE"
+ },
+ {
+  "id": "v03-04",
+  "source_id": "v03",
+  "start_s": 9266.51,
+  "end_s": 9332.64,
+  "category": "meme",
+  "title_th": "กินโนว่าไม่ได้ กินโฮชิไม่ได้",
+  "reason": "He can't eat Nova and can't eat Hoshi, so the logical answer is to eat both, then the hypothetical piles up (one drowning, one quitting help) until the 'Nova splits bodies, we can still help' line. Absurd chain that works without context.",
+  "score": 0.87,
+  "game": "LIVE"
+ },
+ {
+  "id": "v03-05",
+  "source_id": "v03",
+  "start_s": 10389.95,
+  "end_s": 10488.96,
+  "category": "meme",
+  "title_th": "ข่าวปล่อย: นุ่มลักพาตัวในห้องนอน",
+  "reason": "A satirical news bulletin about someone being abducted in the bedroom and extorted, followed by confused 'boyfriend/heroine/villain' roleplay and the 'we're the villain, let's take the money' punchline. Parody-news format reads well without context.",
+  "score": 0.9,
+  "game": "LIVE"
+ }
+]

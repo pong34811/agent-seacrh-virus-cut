@@ -1,0 +1,68 @@
+[
+ {
+  "id": "v01-01",
+  "source_id": "v01",
+  "start_s": 1632.51,
+  "end_s": 1725.78,
+  "category": "gameplay",
+  "title_th": "ไล่ทุกคนว่าเป็นสีแดง",
+  "reason": "Red/white accusation spiral while a death is on the board; the streamer argues who is which and keeps the round tense.",
+  "score": 0.82,
+  "game": "Goose Goose Duck"
+ },
+ {
+  "id": "v01-02",
+  "source_id": "v01",
+  "start_s": 1959.48,
+  "end_s": 2035.48,
+  "category": "gameplay",
+  "title_th": "ตามหาโนว่าให้เจอ",
+  "reason": "Hunting Nova after a long split; the '1..2..3 ready to die' countdown and the innocent-versus-basket kill decision form a clear mini-arc.",
+  "score": 0.78,
+  "game": "Goose Goose Duck"
+ },
+ {
+  "id": "v01-03",
+  "source_id": "v01",
+  "start_s": 3687.87,
+  "end_s": 3805.53,
+  "category": "fun",
+  "title_th": "โหวตตายแค่ 3 คน",
+  "reason": "Late vote with only three players left; the 'three more rounds of votes' and '100 baht each' banter is chatty and quotable.",
+  "score": 0.75,
+  "game": "Goose Goose Duck"
+ },
+ {
+  "id": "v01-04",
+  "source_id": "v01",
+  "start_s": 8105.91,
+  "end_s": 8259.17,
+  "category": "gameplay",
+  "title_th": "อย่าเพิ่งฆ่านะ",
+  "reason": "Controls frozen mid-round while he hunts Nova with teammates; the 'don't kill me yet' panic works as a standalone bit.",
+  "score": 0.8,
+  "game": "Goose Goose Duck"
+ },
+ {
+  "id": "v01-05",
+  "source_id": "v01",
+  "start_s": 9310.0,
+  "end_s": 9405.0,
+  "category": "gameplay",
+  "title_th": "เหลือเวลา 15 วินาที",
+  "reason": "Last-chance standoff: he wants to play alone, begs not to be socially killed, then counts 15 seconds before an explosion.",
+  "score": 0.76,
+  "game": "Goose Goose Duck"
+ },
+ {
+  "id": "v01-06",
+  "source_id": "v01",
+  "start_s": 10946.16,
+  "end_s": 11084.0,
+  "category": "gameplay",
+  "title_th": "ยอมให้โบ๊ทกัน",
+  "reason": "Confession and push for the bot to play out, a bell press, then a sudden 'stay away from me' beat for a punchy ending.",
+  "score": 0.8,
+  "game": "Goose Goose Duck"
+ }
+]

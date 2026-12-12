@@ -27,6 +27,7 @@ CLIP_MIN_S = _job["CLIP_MIN_S"]
 CLIP_MAX_S = _job["CLIP_MAX_S"]
 CATEGORIES = _job["CATEGORIES"]
 LANGUAGE = _job["LANGUAGE"]
+TRANSCRIBE_PAD_S = _job.get("TRANSCRIBE_PAD_S", 60)
 VIDEO_EXTS = {".mp4", ".mkv", ".mov", ".webm", ".ts", ".m4v"}
 GAME_OVERRIDES = _job.get("GAME_OVERRIDES", {})        # file-name substring -> game name
 RESOLVE_PROJECTS = _job.get("RESOLVE_PROJECTS", {})    # Resolve project -> [source_id, ...]
